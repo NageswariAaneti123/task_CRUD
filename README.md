@@ -79,7 +79,7 @@ python manage.py runserver
 
 ## Access API
 
-Base URL: http://127.0.0.1:8000/api/tasks/  
+Base URL: http://127.0.0.1:8000/TaskCRUD/  
 
 ---
 
